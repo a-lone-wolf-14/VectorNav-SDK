@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/vectornav-python/cpp/examples/GettingStarted/build/cmake_install.cmake",
+		"C:/vectornav-python/cpp/examples/GettingStarted/build/oVnSensor/cmake_install.cmake",
+		"C:/vectornav-python/cpp/examples/GettingStarted/build/oVnSensor/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -28,7 +28,7 @@
 % THE SOFTWARE.
 
 %% Make .NET assembly visible to MATLAB
-vnsdkAssembly = NET.addAssembly([pwd '\..\..\..\net\VnSdk_Net.dll']); % change to file path
+vnsdkAssembly = NET.addAssembly(['C:\vectornav-python\net\VnSdk_Net.dll']); % change to file path
 import VNSDK.* % Get rid of 'VNSDK' namespace qualifications
 
 %{
@@ -48,7 +48,7 @@ This example will achieve the following:
 
 % Define the port connection parameters to be used later
 if ~exist('portName', 'var')
-    portName = 'COM1'; % Change the sensor port name to the COM port of your local machine
+    portName = 'COM4'; % Change the sensor port name to the COM port of your local machine
 end
 
 %% 1. Instantiate a Sensor object and use it to connect to the VectorNav unit

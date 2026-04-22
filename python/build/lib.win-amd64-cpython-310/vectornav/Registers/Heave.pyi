@@ -1,0 +1,73 @@
+"""
+Heave Submodule
+"""
+from __future__ import annotations
+import typing
+import vectornav.Registers
+__all__: list[str] = ['HeaveBasicConfig', 'HeaveOutputs']
+class HeaveBasicConfig(vectornav.Registers.ConfigurationRegister):
+    def __init__(self) -> None:
+        ...
+    @property
+    def delayedHeaveCutoffFreq(self) -> float | None:
+        ...
+    @delayedHeaveCutoffFreq.setter
+    def delayedHeaveCutoffFreq(self, arg0: typing.SupportsFloat | None) -> None:
+        ...
+    @property
+    def heaveCutoffFreq(self) -> float | None:
+        ...
+    @heaveCutoffFreq.setter
+    def heaveCutoffFreq(self, arg0: typing.SupportsFloat | None) -> None:
+        ...
+    @property
+    def heaveRateCutoffFreq(self) -> float | None:
+        ...
+    @heaveRateCutoffFreq.setter
+    def heaveRateCutoffFreq(self, arg0: typing.SupportsFloat | None) -> None:
+        ...
+    @property
+    def initialWaveAmplitude(self) -> float | None:
+        ...
+    @initialWaveAmplitude.setter
+    def initialWaveAmplitude(self, arg0: typing.SupportsFloat | None) -> None:
+        ...
+    @property
+    def initialWavePeriod(self) -> float | None:
+        ...
+    @initialWavePeriod.setter
+    def initialWavePeriod(self, arg0: typing.SupportsFloat | None) -> None:
+        ...
+    @property
+    def maxWavePeriod(self) -> float | None:
+        ...
+    @maxWavePeriod.setter
+    def maxWavePeriod(self, arg0: typing.SupportsFloat | None) -> None:
+        ...
+    @property
+    def minWaveAmplitude(self) -> float | None:
+        ...
+    @minWaveAmplitude.setter
+    def minWaveAmplitude(self, arg0: typing.SupportsFloat | None) -> None:
+        ...
+class HeaveOutputs(vectornav.Registers.MeasurementRegister):
+    def __init__(self) -> None:
+        ...
+    @property
+    def delayedHeave(self) -> float:
+        ...
+    @delayedHeave.setter
+    def delayedHeave(self, arg0: typing.SupportsFloat) -> None:
+        ...
+    @property
+    def heave(self) -> float:
+        ...
+    @heave.setter
+    def heave(self, arg0: typing.SupportsFloat) -> None:
+        ...
+    @property
+    def heaveRate(self) -> float:
+        ...
+    @heaveRate.setter
+    def heaveRate(self, arg0: typing.SupportsFloat) -> None:
+        ...
